@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+*.node
+
+# Build artifacts
+*.app
+*.dmg
+*.zip
+temp_build/
+native_build_temp/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
