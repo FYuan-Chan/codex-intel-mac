@@ -44,7 +44,7 @@ Run [OpenAI Codex Desktop](https://github.com/openai/codex) on Intel (x86_64) Ma
 ### Option 1: One-click rebuild (recommended)
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/codex-intel-mac.git
+git clone https://github.com/FYuan-Chan/codex-intel-mac.git
 cd codex-intel-mac
 chmod +x scripts/rebuild.sh
 ./scripts/rebuild.sh
@@ -184,6 +184,10 @@ This project would not be possible without:
 - EPIPE error handling for Finder/Spotlight launches
 - Auto-collapse behavior fix (`LocalConversationThread` JS patch)
 - Performance-optimized launch configuration (`--disable-renderer-backgrounding`, etc.)
+
+## Author
+
+- GitHub: [@FYuan-Chan](https://github.com/FYuan-Chan)
 
 ## License
 
